@@ -1,6 +1,6 @@
 # Revenue guarantees for a rank-based single-item auction
 
-For N ≥ 3 bidders with a common value distribution on [0,1] and arbitrary dependence, the argument puts the smallest uniform loss coefficient between exp(−N) and exp(2 − N). A coefficient ε means guaranteeing revenue of at least μ − ε(1 − μ) for every marginal mean μ. The auction assigns probability according to rank and increases the top bidder’s share logarithmically above a threshold. Independent equal-revenue bids give a lower bound. For three bidders the sharper bounds are 0.0894 and 0.3033. The proof was written and checked by AI agents; no person has reviewed it.
+For N ≥ 3 bidders with a common marginal on [0,1] and arbitrary dependence, the infimum of uniform loss coefficients over dominant-strategy truthful, ex-post individually rational single-item mechanisms is between exp(−N) and exp(2 − N). A coefficient ε means guaranteeing revenue of at least μ − ε(1 − μ) for every marginal mean μ. The auction assigns probability according to rank and increases the top bidder’s share logarithmically above a threshold. Independent equal-revenue bids give a lower bound. For three bidders the sharper bounds are 0.0894 and 0.3033. The proof was written and checked by AI agents; no person has reviewed it.
 
 ## How to check it
 
